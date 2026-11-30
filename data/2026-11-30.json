@@ -215,11 +215,11 @@
    "last_seen": "08:55",
    "quai": "unknown",
    "arr_t": "09:14",
-   "arr_exp": "09:14",
-   "arr_delay": 1,
-   "arr_lead": 19,
-   "arr_status": "delayed",
-   "arr_seen": "08:55"
+   "arr_exp": "09:19",
+   "arr_delay": 6,
+   "arr_lead": 22,
+   "arr_status": "ontime",
+   "arr_seen": "08:58"
   },
   {
    "key": "130750",
@@ -231,17 +231,17 @@
    "mission": "PELE",
    "dep_exp": "09:06",
    "dep_delay": 0,
-   "dep_lead": 11,
+   "dep_lead": 8,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "08:55",
+   "last_seen": "08:58",
    "quai": "unknown",
    "arr_t": "09:32",
    "arr_exp": "09:32",
    "arr_delay": 0,
-   "arr_lead": 37,
+   "arr_lead": 34,
    "arr_status": "ontime",
-   "arr_seen": "08:55"
+   "arr_seen": "08:58"
   },
   {
    "key": "130914",
@@ -253,21 +253,21 @@
    "mission": "POLO",
    "dep_exp": "09:45",
    "dep_delay": 0,
-   "dep_lead": 50,
+   "dep_lead": 47,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "08:55",
+   "last_seen": "08:58",
    "quai": "unknown",
    "arr_t": "10:16",
    "arr_exp": "10:16",
    "arr_delay": 0,
-   "arr_lead": 81,
+   "arr_lead": 78,
    "arr_status": "ontime",
-   "arr_seen": "08:55"
+   "arr_seen": "08:58"
   }
  ],
  "messages": [],
- "updated": "2026-11-30T08:55+01:00",
+ "updated": "2026-11-30T08:58+01:00",
  "stops": {
   "vernouillet": "STIF:StopArea:SP:47964:",
   "lazare": "STIF:StopArea:SP:58566:"
