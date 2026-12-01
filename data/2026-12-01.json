@@ -193,11 +193,11 @@
    "last_seen": "08:46",
    "quai": "unknown",
    "arr_t": "09:15",
-   "arr_exp": "09:15",
-   "arr_delay": 0,
-   "arr_lead": 10,
+   "arr_exp": "09:14",
+   "arr_delay": -1,
+   "arr_lead": 7,
    "arr_status": "ontime",
-   "arr_seen": "09:04"
+   "arr_seen": "09:07"
   },
   {
    "key": "130750",
@@ -207,19 +207,19 @@
    "ref": "SNCF_MAGENTA_PRD:VehicleJourney::f88000de-4436-4af6-934d-12fbf42374c5:LOC",
    "t": "09:06",
    "mission": "PALE",
-   "dep_exp": "09:06",
-   "dep_delay": 0,
-   "dep_lead": 2,
+   "dep_exp": "09:07",
+   "dep_delay": 2,
+   "dep_lead": 0,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "09:04",
+   "last_seen": "09:07",
    "quai": "unknown",
    "arr_t": "09:32",
-   "arr_exp": "09:32",
-   "arr_delay": 0,
-   "arr_lead": 27,
+   "arr_exp": "09:33",
+   "arr_delay": 2,
+   "arr_lead": 26,
    "arr_status": "ontime",
-   "arr_seen": "09:04"
+   "arr_seen": "09:07"
   },
   {
    "key": "130914",
@@ -231,21 +231,21 @@
    "mission": "POLO",
    "dep_exp": "09:45",
    "dep_delay": 0,
-   "dep_lead": 41,
+   "dep_lead": 37,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "09:04",
+   "last_seen": "09:07",
    "quai": "unknown",
    "arr_t": "10:16",
    "arr_exp": "10:16",
    "arr_delay": 0,
-   "arr_lead": 71,
+   "arr_lead": 68,
    "arr_status": "ontime",
-   "arr_seen": "09:04"
+   "arr_seen": "09:07"
   }
  ],
  "messages": [],
- "updated": "2026-12-01T09:04+01:00",
+ "updated": "2026-12-01T09:07+01:00",
  "stops": {
   "vernouillet": "STIF:StopArea:SP:47964:",
   "lazare": "STIF:StopArea:SP:58566:"
