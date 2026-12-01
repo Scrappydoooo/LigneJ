@@ -62,10 +62,10 @@
    "quai": "unknown",
    "arr_t": "07:11",
    "arr_exp": "07:11",
-   "arr_delay": 1,
-   "arr_lead": 18,
+   "arr_delay": 0,
+   "arr_lead": 14,
    "arr_status": "ontime",
-   "arr_seen": "06:53"
+   "arr_seen": "06:56"
   },
   {
    "key": "130722",
@@ -75,19 +75,19 @@
    "ref": "SNCF_MAGENTA_PRD:VehicleJourney::81c12483-acf2-4cf8-a682-e79aca1bb11d:LOC",
    "t": "07:04",
    "mission": "PALE",
-   "dep_exp": "07:04",
-   "dep_delay": 0,
-   "dep_lead": 11,
+   "dep_exp": "07:05",
+   "dep_delay": 1,
+   "dep_lead": 9,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "06:53",
+   "last_seen": "06:56",
    "quai": "unknown",
    "arr_t": "07:32",
    "arr_exp": "07:32",
-   "arr_delay": 0,
-   "arr_lead": 38,
+   "arr_delay": 1,
+   "arr_lead": 36,
    "arr_status": "ontime",
-   "arr_seen": "06:53"
+   "arr_seen": "06:56"
   },
   {
    "key": "130728",
@@ -99,17 +99,17 @@
    "mission": "PALE",
    "dep_exp": "07:30",
    "dep_delay": 0,
-   "dep_lead": 36,
+   "dep_lead": 33,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "06:53",
+   "last_seen": "06:56",
    "quai": "unknown",
    "arr_t": "07:58",
    "arr_exp": "07:58",
    "arr_delay": 0,
-   "arr_lead": 64,
+   "arr_lead": 61,
    "arr_status": "ontime",
-   "arr_seen": "06:53"
+   "arr_seen": "06:56"
   },
   {
    "key": "130734",
@@ -121,17 +121,17 @@
    "mission": "PALE",
    "dep_exp": "07:46",
    "dep_delay": 0,
-   "dep_lead": 53,
+   "dep_lead": 50,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "06:53",
+   "last_seen": "06:56",
    "quai": "unknown",
    "arr_t": "08:14",
    "arr_exp": "08:14",
    "arr_delay": 0,
-   "arr_lead": 81,
+   "arr_lead": 78,
    "arr_status": "ontime",
-   "arr_seen": "06:53"
+   "arr_seen": "06:56"
   },
   {
    "key": "130736",
@@ -143,17 +143,17 @@
    "mission": "PALE",
    "dep_exp": "08:07",
    "dep_delay": 0,
-   "dep_lead": 74,
+   "dep_lead": 71,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "06:53",
+   "last_seen": "06:56",
    "quai": "unknown",
    "arr_t": "08:35",
    "arr_exp": "08:35",
    "arr_delay": 0,
-   "arr_lead": 101,
+   "arr_lead": 98,
    "arr_status": "ontime",
-   "arr_seen": "06:53"
+   "arr_seen": "06:56"
   },
   {
    "key": "130742",
@@ -165,17 +165,17 @@
    "mission": "PALE",
    "dep_exp": "08:29",
    "dep_delay": 0,
-   "dep_lead": 96,
+   "dep_lead": 93,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "06:53",
+   "last_seen": "06:56",
    "quai": "unknown",
    "arr_t": "08:57",
    "arr_exp": "08:57",
    "arr_delay": 0,
-   "arr_lead": 124,
+   "arr_lead": 121,
    "arr_status": "ontime",
-   "arr_seen": "06:53"
+   "arr_seen": "06:56"
   },
   {
    "key": "130746",
@@ -187,17 +187,17 @@
    "mission": "PALE",
    "dep_exp": "08:47",
    "dep_delay": 0,
-   "dep_lead": 113,
+   "dep_lead": 110,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "06:53",
+   "last_seen": "06:56",
    "quai": "unknown",
    "arr_t": "09:15",
    "arr_exp": "09:15",
    "arr_delay": 0,
-   "arr_lead": 141,
+   "arr_lead": 138,
    "arr_status": "ontime",
-   "arr_seen": "06:53"
+   "arr_seen": "06:56"
   },
   {
    "key": "130750",
@@ -209,17 +209,17 @@
    "mission": "PALE",
    "dep_exp": "09:06",
    "dep_delay": 0,
-   "dep_lead": 132,
+   "dep_lead": 129,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "06:53",
+   "last_seen": "06:56",
    "quai": "unknown",
    "arr_t": "09:32",
    "arr_exp": "09:32",
    "arr_delay": 0,
-   "arr_lead": 158,
+   "arr_lead": 155,
    "arr_status": "ontime",
-   "arr_seen": "06:53"
+   "arr_seen": "06:56"
   },
   {
    "key": "130914",
@@ -231,14 +231,14 @@
    "mission": "POLO",
    "dep_exp": "09:45",
    "dep_delay": 0,
-   "dep_lead": 171,
+   "dep_lead": 168,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "06:53"
+   "last_seen": "06:56"
   }
  ],
  "messages": [],
- "updated": "2026-12-01T06:53+01:00",
+ "updated": "2026-12-01T06:56+01:00",
  "stops": {
   "vernouillet": "STIF:StopArea:SP:47964:",
   "lazare": "STIF:StopArea:SP:58566:"
