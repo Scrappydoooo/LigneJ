@@ -307,7 +307,7 @@
    "t": "15:49",
    "dep_exp": "15:49",
    "dep_delay": 0,
-   "dep_lead": 25,
+   "dep_lead": 24,
    "dep_status": "ontime",
    "dep_seen": "15:24"
   },
@@ -330,7 +330,7 @@
    "t": "16:17",
    "dep_exp": "16:17",
    "dep_delay": 0,
-   "dep_lead": 53,
+   "dep_lead": 52,
    "dep_status": "ontime",
    "dep_seen": "15:24"
   },
@@ -353,7 +353,7 @@
    "t": "16:44",
    "dep_exp": "16:44",
    "dep_delay": 0,
-   "dep_lead": 80,
+   "dep_lead": 79,
    "dep_status": "ontime",
    "dep_seen": "15:24"
   },
@@ -376,7 +376,7 @@
    "t": "17:03",
    "dep_exp": "17:03",
    "dep_delay": 0,
-   "dep_lead": 99,
+   "dep_lead": 98,
    "dep_status": "ontime",
    "dep_seen": "15:24"
   },
@@ -399,7 +399,7 @@
    "t": "17:24",
    "dep_exp": "17:24",
    "dep_delay": 0,
-   "dep_lead": 120,
+   "dep_lead": 119,
    "dep_status": "ontime",
    "dep_seen": "15:24"
   },
@@ -422,7 +422,7 @@
    "t": "17:44",
    "dep_exp": "17:44",
    "dep_delay": 0,
-   "dep_lead": 140,
+   "dep_lead": 139,
    "dep_status": "ontime",
    "dep_seen": "15:24"
   }
