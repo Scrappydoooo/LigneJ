@@ -261,13 +261,13 @@
    "arr_t": "10:16",
    "arr_exp": "10:14",
    "arr_delay": -2,
-   "arr_lead": -13,
+   "arr_lead": -16,
    "arr_status": "ontime",
-   "arr_seen": "10:26"
+   "arr_seen": "10:29"
   }
  ],
  "messages": [],
- "updated": "2026-12-02T10:26+01:00",
+ "updated": "2026-12-02T10:29+01:00",
  "stops": {
   "vernouillet": "STIF:StopArea:SP:47964:",
   "lazare": "STIF:StopArea:SP:58566:"
