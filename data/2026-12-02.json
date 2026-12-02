@@ -259,15 +259,15 @@
    "last_seen": "09:44",
    "quai": "unknown",
    "arr_t": "10:16",
-   "arr_exp": "10:15",
-   "arr_delay": -1,
-   "arr_lead": 7,
+   "arr_exp": "10:14",
+   "arr_delay": -2,
+   "arr_lead": 2,
    "arr_status": "ontime",
-   "arr_seen": "10:08"
+   "arr_seen": "10:11"
   }
  ],
  "messages": [],
- "updated": "2026-12-02T10:08+01:00",
+ "updated": "2026-12-02T10:11+01:00",
  "stops": {
   "vernouillet": "STIF:StopArea:SP:47964:",
   "lazare": "STIF:StopArea:SP:58566:"
