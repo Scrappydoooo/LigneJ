@@ -170,11 +170,11 @@
    "last_seen": "07:37",
    "quai": "unknown",
    "arr_t": "08:35",
-   "arr_exp": "08:56",
-   "arr_delay": 21,
-   "arr_lead": 2,
+   "arr_exp": "08:57",
+   "arr_delay": 23,
+   "arr_lead": 1,
    "arr_status": "ontime",
-   "arr_seen": "08:54"
+   "arr_seen": "08:57"
   },
   {
    "key": "130742",
@@ -186,17 +186,17 @@
    "mission": "PALE",
    "dep_exp": "08:29",
    "dep_delay": 0,
-   "dep_lead": -25,
+   "dep_lead": -28,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "08:54",
+   "last_seen": "08:57",
    "quai": "unknown",
    "arr_t": "08:57",
    "arr_exp": "09:06",
-   "arr_delay": 9,
-   "arr_lead": 12,
+   "arr_delay": 8,
+   "arr_lead": 9,
    "arr_status": "ontime",
-   "arr_seen": "08:54"
+   "arr_seen": "08:57"
   },
   {
    "key": "130746",
@@ -208,17 +208,17 @@
    "mission": "PALE",
    "dep_exp": "08:47",
    "dep_delay": 0,
-   "dep_lead": -7,
+   "dep_lead": -10,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "08:54",
+   "last_seen": "08:57",
    "quai": "unknown",
    "arr_t": "09:15",
    "arr_exp": "09:15",
    "arr_delay": 0,
-   "arr_lead": 21,
+   "arr_lead": 18,
    "arr_status": "ontime",
-   "arr_seen": "08:54"
+   "arr_seen": "08:57"
   },
   {
    "key": "130750",
@@ -230,17 +230,17 @@
    "mission": "PALE",
    "dep_exp": "09:06",
    "dep_delay": 0,
-   "dep_lead": 12,
+   "dep_lead": 9,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "08:54",
+   "last_seen": "08:57",
    "quai": "unknown",
    "arr_t": "09:32",
    "arr_exp": "09:32",
    "arr_delay": 0,
-   "arr_lead": 38,
+   "arr_lead": 35,
    "arr_status": "ontime",
-   "arr_seen": "08:54"
+   "arr_seen": "08:57"
   },
   {
    "key": "130914",
@@ -252,21 +252,21 @@
    "mission": "POLO",
    "dep_exp": "09:45",
    "dep_delay": 0,
-   "dep_lead": 51,
+   "dep_lead": 48,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "08:54",
+   "last_seen": "08:57",
    "quai": "unknown",
    "arr_t": "10:16",
    "arr_exp": "10:16",
    "arr_delay": 0,
-   "arr_lead": 82,
+   "arr_lead": 79,
    "arr_status": "ontime",
-   "arr_seen": "08:54"
+   "arr_seen": "08:57"
   }
  ],
  "messages": [],
- "updated": "2026-12-03T08:54+01:00",
+ "updated": "2026-12-03T08:57+01:00",
  "stops": {
   "vernouillet": "STIF:StopArea:SP:47964:",
   "lazare": "STIF:StopArea:SP:58566:"
