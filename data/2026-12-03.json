@@ -344,10 +344,10 @@
    "arr_t": "17:08",
    "arr_exp": "17:08",
    "arr_delay": 0,
-   "arr_lead": 11,
+   "arr_lead": 8,
    "arr_status": "ontime",
    "cancelled": false,
-   "last_seen": "16:57",
+   "last_seen": "17:00",
    "quai": "15",
    "t": "16:44",
    "dep_exp": "16:44",
@@ -367,17 +367,17 @@
    "arr_t": "17:31",
    "arr_exp": "17:31",
    "arr_delay": 0,
-   "arr_lead": 34,
+   "arr_lead": 31,
    "arr_status": "ontime",
    "cancelled": false,
-   "last_seen": "16:57",
+   "last_seen": "17:00",
    "quai": "17",
    "t": "17:03",
    "dep_exp": "17:03",
    "dep_delay": 0,
-   "dep_lead": 5,
+   "dep_lead": 2,
    "dep_status": "ontime",
-   "dep_seen": "16:57"
+   "dep_seen": "17:00"
   },
   {
    "key": "R130837",
@@ -390,17 +390,17 @@
    "arr_t": "17:50",
    "arr_exp": "17:50",
    "arr_delay": 0,
-   "arr_lead": 52,
+   "arr_lead": 49,
    "arr_status": "ontime",
    "cancelled": false,
-   "last_seen": "16:57",
+   "last_seen": "17:00",
    "quai": "unknown",
    "t": "17:24",
    "dep_exp": "17:24",
    "dep_delay": 0,
-   "dep_lead": 26,
+   "dep_lead": 23,
    "dep_status": "ontime",
-   "dep_seen": "16:57"
+   "dep_seen": "17:00"
   },
   {
    "key": "R130843",
@@ -496,7 +496,7 @@
   }
  ],
  "messages": [],
- "updated": "2026-12-03T16:57+01:00",
+ "updated": "2026-12-03T17:00+01:00",
  "stops": {
   "vernouillet": "STIF:StopArea:SP:47964:",
   "lazare": "STIF:StopArea:SP:58566:"
