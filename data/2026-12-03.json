@@ -11,16 +11,16 @@
    "mission": "PALE",
    "dep_exp": "05:46",
    "dep_delay": 0,
-   "dep_lead": 37,
+   "dep_lead": 34,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "05:08",
+   "last_seen": "05:11",
    "arr_t": "06:17",
    "arr_exp": "06:17",
    "arr_delay": 0,
-   "arr_lead": 68,
+   "arr_lead": 65,
    "arr_status": "ontime",
-   "arr_seen": "05:08"
+   "arr_seen": "05:11"
   },
   {
    "key": "130710",
@@ -32,17 +32,17 @@
    "mission": "PALE",
    "dep_exp": "06:08",
    "dep_delay": 0,
-   "dep_lead": 59,
+   "dep_lead": 56,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "05:08",
+   "last_seen": "05:11",
    "quai": "unknown",
    "arr_t": "06:39",
    "arr_exp": "06:39",
    "arr_delay": 0,
-   "arr_lead": 90,
+   "arr_lead": 87,
    "arr_status": "ontime",
-   "arr_seen": "05:08"
+   "arr_seen": "05:11"
   },
   {
    "key": "130714",
@@ -54,17 +54,17 @@
    "mission": "PALE",
    "dep_exp": "06:30",
    "dep_delay": 0,
-   "dep_lead": 81,
+   "dep_lead": 78,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "05:08",
+   "last_seen": "05:11",
    "quai": "unknown",
    "arr_t": "07:01",
    "arr_exp": "07:01",
    "arr_delay": 0,
-   "arr_lead": 112,
+   "arr_lead": 109,
    "arr_status": "ontime",
-   "arr_seen": "05:08"
+   "arr_seen": "05:11"
   },
   {
    "key": "130734",
@@ -76,10 +76,10 @@
    "mission": "PALE",
    "dep_exp": "07:46",
    "dep_delay": 0,
-   "dep_lead": 158,
+   "dep_lead": 155,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "05:08"
+   "last_seen": "05:11"
   },
   {
    "key": "130736",
@@ -91,14 +91,14 @@
    "mission": "PALE",
    "dep_exp": "08:07",
    "dep_delay": 0,
-   "dep_lead": 179,
+   "dep_lead": 176,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "05:08"
+   "last_seen": "05:11"
   }
  ],
  "messages": [],
- "updated": "2026-12-03T05:08+01:00",
+ "updated": "2026-12-03T05:11+01:00",
  "stops": {
   "vernouillet": "STIF:StopArea:SP:47964:",
   "lazare": "STIF:StopArea:SP:58566:"
