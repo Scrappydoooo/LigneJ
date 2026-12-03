@@ -84,9 +84,9 @@
    "arr_t": "07:11",
    "arr_exp": "07:13",
    "arr_delay": 2,
-   "arr_lead": -19,
+   "arr_lead": -22,
    "arr_status": "ontime",
-   "arr_seen": "07:31"
+   "arr_seen": "07:34"
   },
   {
    "key": "130722",
@@ -106,9 +106,9 @@
    "arr_t": "07:32",
    "arr_exp": "07:35",
    "arr_delay": 3,
-   "arr_lead": 4,
+   "arr_lead": 1,
    "arr_status": "ontime",
-   "arr_seen": "07:31"
+   "arr_seen": "07:34"
   },
   {
    "key": "130728",
@@ -128,9 +128,9 @@
    "arr_t": "07:58",
    "arr_exp": "07:58",
    "arr_delay": 1,
-   "arr_lead": 27,
+   "arr_lead": 24,
    "arr_status": "ontime",
-   "arr_seen": "07:31"
+   "arr_seen": "07:34"
   },
   {
    "key": "130734",
@@ -142,17 +142,17 @@
    "mission": "PALE",
    "dep_exp": "07:46",
    "dep_delay": 0,
-   "dep_lead": 15,
+   "dep_lead": 12,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "07:31",
+   "last_seen": "07:34",
    "quai": "unknown",
    "arr_t": "08:14",
    "arr_exp": "08:14",
    "arr_delay": 0,
-   "arr_lead": 43,
+   "arr_lead": 40,
    "arr_status": "ontime",
-   "arr_seen": "07:31"
+   "arr_seen": "07:34"
   },
   {
    "key": "130736",
@@ -164,17 +164,17 @@
    "mission": "PALE",
    "dep_exp": "08:07",
    "dep_delay": 0,
-   "dep_lead": 36,
+   "dep_lead": 33,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "07:31",
+   "last_seen": "07:34",
    "quai": "unknown",
    "arr_t": "08:35",
    "arr_exp": "08:35",
    "arr_delay": 0,
-   "arr_lead": 64,
+   "arr_lead": 61,
    "arr_status": "ontime",
-   "arr_seen": "07:31"
+   "arr_seen": "07:34"
   },
   {
    "key": "130742",
@@ -186,17 +186,17 @@
    "mission": "PALE",
    "dep_exp": "08:29",
    "dep_delay": 0,
-   "dep_lead": 58,
+   "dep_lead": 55,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "07:31",
+   "last_seen": "07:34",
    "quai": "unknown",
    "arr_t": "08:57",
    "arr_exp": "08:57",
    "arr_delay": 0,
-   "arr_lead": 86,
+   "arr_lead": 83,
    "arr_status": "ontime",
-   "arr_seen": "07:31"
+   "arr_seen": "07:34"
   },
   {
    "key": "130746",
@@ -208,17 +208,17 @@
    "mission": "PALE",
    "dep_exp": "08:47",
    "dep_delay": 0,
-   "dep_lead": 75,
+   "dep_lead": 72,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "07:31",
+   "last_seen": "07:34",
    "quai": "unknown",
    "arr_t": "09:15",
    "arr_exp": "09:15",
    "arr_delay": 0,
-   "arr_lead": 103,
+   "arr_lead": 100,
    "arr_status": "ontime",
-   "arr_seen": "07:31"
+   "arr_seen": "07:34"
   },
   {
    "key": "130750",
@@ -230,17 +230,17 @@
    "mission": "PALE",
    "dep_exp": "09:06",
    "dep_delay": 0,
-   "dep_lead": 94,
+   "dep_lead": 91,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "07:31",
+   "last_seen": "07:34",
    "quai": "unknown",
    "arr_t": "09:32",
    "arr_exp": "09:32",
    "arr_delay": 0,
-   "arr_lead": 120,
+   "arr_lead": 117,
    "arr_status": "ontime",
-   "arr_seen": "07:31"
+   "arr_seen": "07:34"
   },
   {
    "key": "130914",
@@ -252,21 +252,21 @@
    "mission": "POLO",
    "dep_exp": "09:45",
    "dep_delay": 0,
-   "dep_lead": 134,
+   "dep_lead": 131,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "07:31",
+   "last_seen": "07:34",
    "quai": "unknown",
    "arr_t": "10:16",
    "arr_exp": "10:16",
    "arr_delay": 0,
-   "arr_lead": 164,
+   "arr_lead": 161,
    "arr_status": "ontime",
-   "arr_seen": "07:31"
+   "arr_seen": "07:34"
   }
  ],
  "messages": [],
- "updated": "2026-12-03T07:31+01:00",
+ "updated": "2026-12-03T07:34+01:00",
  "stops": {
   "vernouillet": "STIF:StopArea:SP:47964:",
   "lazare": "STIF:StopArea:SP:58566:"
