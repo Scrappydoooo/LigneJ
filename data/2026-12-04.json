@@ -643,10 +643,10 @@
    "arr_t": "22:16",
    "arr_exp": "22:17",
    "arr_delay": 1,
-   "arr_lead": 22,
+   "arr_lead": 19,
    "arr_status": "ontime",
    "cancelled": false,
-   "last_seen": "21:55",
+   "last_seen": "21:58",
    "quai": "14",
    "t": "21:47",
    "dep_exp": "21:47",
@@ -657,7 +657,7 @@
   }
  ],
  "messages": [],
- "updated": "2026-12-04T21:55+01:00",
+ "updated": "2026-12-04T21:58+01:00",
  "stops": {
   "vernouillet": "STIF:StopArea:SP:47964:",
   "lazare": "STIF:StopArea:SP:58566:"
