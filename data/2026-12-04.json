@@ -85,7 +85,7 @@
    "arr_t": "07:11",
    "arr_exp": "07:11",
    "arr_delay": 1,
-   "arr_lead": -1,
+   "arr_lead": -2,
    "arr_status": "ontime",
    "arr_seen": "07:13"
   },
