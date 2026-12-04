@@ -173,9 +173,9 @@
    "arr_t": "08:35",
    "arr_exp": "08:44",
    "arr_delay": 10,
-   "arr_lead": -9,
+   "arr_lead": -12,
    "arr_status": "ontime",
-   "arr_seen": "08:53"
+   "arr_seen": "08:56"
   },
   {
    "key": "130742",
@@ -193,11 +193,11 @@
    "last_seen": "08:29",
    "quai": "unknown",
    "arr_t": "08:57",
-   "arr_exp": "08:58",
-   "arr_delay": 1,
-   "arr_lead": 5,
+   "arr_exp": "08:59",
+   "arr_delay": 2,
+   "arr_lead": 3,
    "arr_status": "ontime",
-   "arr_seen": "08:53"
+   "arr_seen": "08:56"
   },
   {
    "key": "130746",
@@ -216,9 +216,9 @@
    "arr_t": "09:15",
    "arr_exp": "09:16",
    "arr_delay": 1,
-   "arr_lead": 22,
+   "arr_lead": 19,
    "arr_status": "ontime",
-   "arr_seen": "08:53"
+   "arr_seen": "08:56"
   },
   {
    "key": "130750",
@@ -230,17 +230,17 @@
    "mission": "PALE",
    "dep_exp": "09:06",
    "dep_delay": 0,
-   "dep_lead": 12,
+   "dep_lead": 9,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "08:53",
+   "last_seen": "08:56",
    "quai": "unknown",
    "arr_t": "09:32",
    "arr_exp": "09:32",
    "arr_delay": 0,
-   "arr_lead": 38,
+   "arr_lead": 35,
    "arr_status": "ontime",
-   "arr_seen": "08:53"
+   "arr_seen": "08:56"
   },
   {
    "key": "130914",
@@ -252,21 +252,21 @@
    "mission": "POLO",
    "dep_exp": "09:45",
    "dep_delay": 0,
-   "dep_lead": 51,
+   "dep_lead": 48,
    "cancelled": false,
    "dep_status": "ontime",
-   "last_seen": "08:53",
+   "last_seen": "08:56",
    "quai": "unknown",
    "arr_t": "10:16",
    "arr_exp": "10:16",
    "arr_delay": 0,
-   "arr_lead": 82,
+   "arr_lead": 79,
    "arr_status": "ontime",
-   "arr_seen": "08:53"
+   "arr_seen": "08:56"
   }
  ],
  "messages": [],
- "updated": "2026-12-04T08:53+01:00",
+ "updated": "2026-12-04T08:56+01:00",
  "stops": {
   "vernouillet": "STIF:StopArea:SP:47964:",
   "lazare": "STIF:StopArea:SP:58566:"
