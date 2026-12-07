@@ -239,9 +239,9 @@
    "arr_t": "09:32",
    "arr_exp": "09:42",
    "arr_delay": 10,
-   "arr_lead": -20,
+   "arr_lead": -23,
    "arr_status": "ontime",
-   "arr_seen": "10:02"
+   "arr_seen": "10:05"
   },
   {
    "key": "130914",
@@ -261,13 +261,13 @@
    "arr_t": "10:16",
    "arr_exp": "10:18",
    "arr_delay": 3,
-   "arr_lead": 17,
+   "arr_lead": 14,
    "arr_status": "ontime",
-   "arr_seen": "10:02"
+   "arr_seen": "10:05"
   }
  ],
  "messages": [],
- "updated": "2026-12-07T10:02+01:00",
+ "updated": "2026-12-07T10:05+01:00",
  "stops": {
   "vernouillet": "STIF:StopArea:SP:47964:",
   "lazare": "STIF:StopArea:SP:58566:"
