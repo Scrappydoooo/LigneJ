@@ -239,9 +239,9 @@
    "arr_t": "09:32",
    "arr_exp": "09:42",
    "arr_delay": 10,
-   "arr_lead": -5,
+   "arr_lead": -8,
    "arr_status": "ontime",
-   "arr_seen": "09:46"
+   "arr_seen": "09:49"
   },
   {
    "key": "130914",
@@ -260,14 +260,14 @@
    "quai": "unknown",
    "arr_t": "10:16",
    "arr_exp": "10:17",
-   "arr_delay": 1,
-   "arr_lead": 30,
+   "arr_delay": 2,
+   "arr_lead": 28,
    "arr_status": "ontime",
-   "arr_seen": "09:46"
+   "arr_seen": "09:49"
   }
  ],
  "messages": [],
- "updated": "2026-12-07T09:46+01:00",
+ "updated": "2026-12-07T09:49+01:00",
  "stops": {
   "vernouillet": "STIF:StopArea:SP:47964:",
   "lazare": "STIF:StopArea:SP:58566:"
