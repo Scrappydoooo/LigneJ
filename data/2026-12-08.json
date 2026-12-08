@@ -129,7 +129,7 @@
    "arr_t": "07:58",
    "arr_exp": "08:01",
    "arr_delay": 3,
-   "arr_lead": -8,
+   "arr_lead": -9,
    "arr_status": "ontime",
    "arr_seen": "08:09"
   },
@@ -151,7 +151,7 @@
    "arr_t": "08:14",
    "arr_exp": "08:16",
    "arr_delay": 2,
-   "arr_lead": 7,
+   "arr_lead": 6,
    "arr_status": "ontime",
    "arr_seen": "08:09"
   },
@@ -253,7 +253,7 @@
    "mission": "POLO",
    "dep_exp": "09:45",
    "dep_delay": 0,
-   "dep_lead": 96,
+   "dep_lead": 95,
    "cancelled": false,
    "dep_status": "ontime",
    "last_seen": "08:09",
