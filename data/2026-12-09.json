@@ -642,23 +642,23 @@
    "mission": "MALA",
    "dest": "Mantes-la-Jolie",
    "arr_t": "22:16",
-   "arr_exp": "22:16",
-   "arr_delay": 0,
-   "arr_lead": 31,
+   "arr_exp": "22:17",
+   "arr_delay": 1,
+   "arr_lead": 29,
    "arr_status": "ontime",
    "cancelled": false,
-   "last_seen": "21:45",
+   "last_seen": "21:48",
    "quai": "26",
    "t": "21:47",
-   "dep_exp": "21:47",
-   "dep_delay": 0,
-   "dep_lead": 2,
+   "dep_exp": "21:48",
+   "dep_delay": 1,
+   "dep_lead": -1,
    "dep_status": "ontime",
-   "dep_seen": "21:45"
+   "dep_seen": "21:48"
   }
  ],
  "messages": [],
- "updated": "2026-12-09T21:45+01:00",
+ "updated": "2026-12-09T21:48+01:00",
  "stops": {
   "vernouillet": "STIF:StopArea:SP:47964:",
   "lazare": "STIF:StopArea:SP:58566:"
