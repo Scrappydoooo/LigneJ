@@ -173,9 +173,9 @@
    "arr_t": "08:35",
    "arr_exp": "08:42",
    "arr_delay": 7,
-   "arr_lead": -4,
+   "arr_lead": -7,
    "arr_status": "ontime",
-   "arr_seen": "08:46"
+   "arr_seen": "08:49"
   },
   {
    "key": "130742",
@@ -193,11 +193,11 @@
    "last_seen": "08:28",
    "quai": "unknown",
    "arr_t": "08:57",
-   "arr_exp": "08:58",
-   "arr_delay": 1,
-   "arr_lead": 12,
+   "arr_exp": "08:59",
+   "arr_delay": 2,
+   "arr_lead": 10,
    "arr_status": "ontime",
-   "arr_seen": "08:46"
+   "arr_seen": "08:49"
   },
   {
    "key": "130746",
@@ -209,17 +209,17 @@
    "mission": "PALE",
    "dep_exp": "09:04",
    "dep_delay": 18,
-   "dep_lead": 18,
+   "dep_lead": 15,
    "cancelled": true,
    "dep_status": "cancelled",
-   "last_seen": "08:46",
+   "last_seen": "08:49",
    "quai": "unknown",
    "arr_t": "09:15",
    "arr_exp": "09:32",
    "arr_delay": 18,
-   "arr_lead": 46,
+   "arr_lead": 43,
    "arr_status": "cancelled",
-   "arr_seen": "08:46"
+   "arr_seen": "08:49"
   },
   {
    "key": "130750",
@@ -231,17 +231,17 @@
    "mission": "PALE",
    "dep_exp": "09:14",
    "dep_delay": 8,
-   "dep_lead": 28,
+   "dep_lead": 25,
    "cancelled": false,
-   "dep_status": "delayed",
-   "last_seen": "08:46",
+   "dep_status": "ontime",
+   "last_seen": "08:49",
    "quai": "unknown",
    "arr_t": "09:32",
    "arr_exp": "09:40",
    "arr_delay": 8,
-   "arr_lead": 54,
-   "arr_status": "delayed",
-   "arr_seen": "08:46"
+   "arr_lead": 51,
+   "arr_status": "ontime",
+   "arr_seen": "08:49"
   },
   {
    "key": "130914",
@@ -253,21 +253,21 @@
    "mission": "POLO",
    "dep_exp": "09:45",
    "dep_delay": 0,
-   "dep_lead": 59,
+   "dep_lead": 56,
    "cancelled": true,
    "dep_status": "cancelled",
-   "last_seen": "08:46",
+   "last_seen": "08:49",
    "quai": "unknown",
    "arr_t": "10:16",
    "arr_exp": "10:16",
    "arr_delay": 0,
-   "arr_lead": 90,
+   "arr_lead": 87,
    "arr_status": "cancelled",
-   "arr_seen": "08:46"
+   "arr_seen": "08:49"
   }
  ],
  "messages": [],
- "updated": "2026-12-09T08:46+01:00",
+ "updated": "2026-12-09T08:49+01:00",
  "stops": {
   "vernouillet": "STIF:StopArea:SP:47964:",
   "lazare": "STIF:StopArea:SP:58566:"
