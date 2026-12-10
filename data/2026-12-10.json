@@ -260,14 +260,14 @@
    "quai": "unknown",
    "arr_t": "10:16",
    "arr_exp": "10:20",
-   "arr_delay": 5,
-   "arr_lead": 14,
+   "arr_delay": 4,
+   "arr_lead": 10,
    "arr_status": "ontime",
-   "arr_seen": "10:06"
+   "arr_seen": "10:09"
   }
  ],
  "messages": [],
- "updated": "2026-12-10T10:06+01:00",
+ "updated": "2026-12-10T10:09+01:00",
  "stops": {
   "vernouillet": "STIF:StopArea:SP:47964:",
   "lazare": "STIF:StopArea:SP:58566:"
