@@ -652,7 +652,7 @@
    "t": "21:47",
    "dep_exp": "21:47",
    "dep_delay": 0,
-   "dep_lead": 12,
+   "dep_lead": 11,
    "dep_status": "ontime",
    "dep_seen": "21:35"
   }
